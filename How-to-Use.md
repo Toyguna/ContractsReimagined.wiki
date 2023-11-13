@@ -1,8 +1,8 @@
-## Configuring
+# Configuring
 
 Contracts: Reimagined consists of two config files located in ``addons/sourcemod/configs/ContractsReimagined``
 
-### tasks.cfg
+## tasks.cfg
 This cfg file is used to create tasks.
 
 Syntax:
@@ -35,7 +35,7 @@ Syntax:
 }
 ```
 
-### contracts.cfg
+## contracts.cfg
 This cfg file is used to create contracts.
 
 Syntax:
@@ -57,7 +57,7 @@ Syntax:
 
 NOTE: For configuring rewards, see extentions page.
 
-### Task Types
+## Task Types
 
 Generic Types:
 * "Kill" -> Get a kill
@@ -80,7 +80,7 @@ CS:GO Types:
 * "CSFireKill" -> Get a kill with a Molotov or an Incendiary Grenade
 * "CSBombKill" -> Get a kill with the C4
 
-### Task Details
+## Task Details
 Generic Details:
 * "Any" -> Any detail
 
