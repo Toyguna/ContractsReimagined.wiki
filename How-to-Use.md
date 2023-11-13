@@ -1,5 +1,3 @@
-# How to Use
-
 ## Configuring
 
 Contracts: Reimagined consists of two config files located in ``addons/sourcemod/configs/ContractsReimagined``
