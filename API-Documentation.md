@@ -139,10 +139,72 @@ Generic Types:
 - ``Type_Headshot`` -> Headshot a player
 
 TF2 Types:
-- ``Type_TF2Uber`` -> 
-- ```` -> 
-- ```` -> 
-- ```` -> 
-- ```` -> 
+- ``Type_TF2Uber`` -> Uber a player
+- ``Type_TF2Cap`` -> Capture a point
+- ``Type_TF2WinRound`` -> Win a round
+- ``Type_TF2WinMatch`` -> Win a match
+- ``Type_TF2CastSpell`` -> Cast a spell
+- ``Type_TF2KillBySpell`` -> Get a kill with a spell
 
 CS:GO Types:
+- ``Type_CSPlant`` -> Plant the bomb
+- ``Type_CSDefuse`` -> Defuse the bomb
+- ``Type_CSWinRound`` -> Win a round
+- ``Type_CSWinMatch`` -> Win a match
+- ``Type_CSGrenadeKill`` -> Get a kill with an HE Grenade
+- ``Type_CSFireKill`` -> Get a kill with a Molotov or an Incendiary Grenade
+- ``Type_CSBombKill`` -> Get a kill with C4
+
+## Contracts_TaskDetail
+
+Generic Details:
+- ``Detail_Unknown`` -> Unknown detail
+- ``Detail_Any`` -> Any detail
+
+TF2 Details:
+- ``Detail_TF2Scout`` -> Scout class
+- ``Detail_TF2Soldier`` -> Soldier class
+- ``Detail_TF2Pyro`` -> Pyro class
+- ``Detail_TF2Demoman`` -> Demoman class
+- ``Detail_TF2Heavy`` -> Heavy class
+- ``Detail_TF2Engineer`` -> Engineer class
+- ``Detail_TF2Medic`` -> Medic class
+- ``Detail_TF2Sniper`` -> Sniper class
+- ``Detail_TF2Spy`` -> Spy class
+
+CS:GO Details:
+- ``Detail_CSCounterTerrorist`` -> CounterTerrorist team
+- ``Detail_CSTerrorist`` -> Terrorist team
+
+# Enum Structs
+```php
+enum struct Contracts_Contract
+```
+- Properties:
+    - ``id`` - Id of contract
+    - ``name`` - Display name of contract
+    - ``owner`` - Client index of owner (-1 means the struct is a template struct, do not modify unless you know what you are doing!)
+    - ``tasks`` - An ArrayList handle containing the contract's tasks (Contracats_Task)
+
+- Methods:
+    - ``void Init()`` - Initializes the contract, not necessary unless created manually.
+    - ``void AddTask(Contracts_Task task)`` - Add a task to the ArrayList
+    - ``int GetCompletion()`` - Returns completion percentage of the contract
+    - ``bool IsCompleted()``- Returns true if the contract is completed, false otherwise
+
+```php
+enum struct Contracts_Task
+```
+- Properties:
+    - ``id`` - Id of task
+    - ``name`` - Display name of task
+    - ``goal`` - Objective of task
+    - ``progres`` - Progress to objective
+    - ``index`` - Index in contract (-1 means the sturct is a template struct, do not modify unless you know what you are doing!)
+    - ``type`` - A Contracts_TaskType value storing the task's type
+    - ``detail_as`` - A Contracts_TaskDetail value storing the task's "as" detail
+    - ``detail_target`` - A Contracts_TaskDetail value storing the task's "target" detail
+
+- Methods:
+    - ``int GetCompletion()`` - Returns completion percentage of the task
+    - ``bool IsCompleted()``- Returns true if the task is completed, false otherwise
