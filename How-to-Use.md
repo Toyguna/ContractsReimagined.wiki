@@ -70,6 +70,7 @@ Syntax:
 NOTE: For configuring rewards, see extentions page.
 
 ## Task Types
+More types will be added.
 
 Generic Types:
 * "Kill" -> Get a kill
@@ -93,6 +94,8 @@ CS:GO Types:
 * "CSBombKill" -> Get a kill with the C4
 
 ## Task Details
+More details for more customization will be added.
+
 Generic Details:
 * "Any" -> Any detail
 
