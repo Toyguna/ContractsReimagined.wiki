@@ -129,3 +129,20 @@ Called when a client turns in their contract
 - Parameters:
     - ``client`` - Index of client
     - ``contract_id`` - Id of contract
+
+# Enums
+## Contracts_TaskType
+
+Generic Types:
+- ``Type_Unknown`` -> Unknown type
+- ``Type_Kill`` -> Kill a player
+- ``Type_Headshot`` -> Headshot a player
+
+TF2 Types:
+- ``Type_TF2Uber`` -> 
+- ```` -> 
+- ```` -> 
+- ```` -> 
+- ```` -> 
+
+CS:GO Types:
