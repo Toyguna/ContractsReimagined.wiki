@@ -15,7 +15,7 @@ Syntax:
 
         "type" "Kill" // Type of task
 
-        "details" {
+        "details" {  // For detailed Task Detail & Task Type documentation, scroll down.
             "target" "Any" // Target's detail
             "as" "Any" // Client's detail
         }
@@ -30,6 +30,18 @@ Syntax:
         "details" {
             "target" "Any"
             "as" "Any"
+        }
+    }
+
+    "kill_5_scouts"
+    {
+        "display_name" "Kill 5 Scout"
+
+        "type" "Kill"
+
+        "details" {
+            "target" "TF2Scout" // target Scout class, only Scout kills will count!
+            "as" "Any" // as any class
         }
     }
 }
